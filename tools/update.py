@@ -9,6 +9,8 @@
 脚本会下载 IPA 读出包名 / 版本 / 最低系统版本，所以不用手填。
 如果 IPA 里的版本号不是应用版本（比如 LÖVE 移植的 IPA 写的是引擎版本），
 在该行加 "version_from_tag": true，版本号就取 Release 的 tag。
+单个 App 的最新 Release 没有符合条件的 .ipa（或下载失败）时跳过该 App、
+保留旧 apps.json 里的旧版，只打警告，不让整轮失败。
 """
 import json
 import os
@@ -116,13 +118,38 @@ def build_app(cfg):
     return app
 
 
+def find_old_app(old_apps, cfg):
+    """在旧 apps.json 里找 cfg 对应的条目：优先按 repos.json 写的 name，
+    否则按 repo owner（developerName）匹配，唯一才算。找不到返回 None。"""
+    if cfg.get("name"):
+        for a in old_apps:
+            if a.get("name") == cfg["name"]:
+                return a
+    owner = cfg["repo"].split("/")[0]
+    cands = [a for a in old_apps if a.get("developerName") == owner]
+    return cands[0] if len(cands) == 1 else None
+
+
 def main():
     repos = json.loads(REPOS_FILE.read_text())
-    apps = [build_app(cfg) for cfg in repos]
-    apps.sort(key=lambda a: a["name"].lower())
     existing = {}
     if OUT_FILE.exists():
         existing = json.loads(OUT_FILE.read_text())
+    old_apps = existing.get("apps", [])
+    apps = []
+    for cfg in repos:
+        try:
+            apps.append(build_app(cfg))
+        except Exception as e:
+            # 单个 App 出问题不拖垮整轮：保留旧版、只打警告
+            print(f"   ⚠ 跳过 {cfg['repo']}：{e}")
+            old = find_old_app(old_apps, cfg)
+            if old is None:
+                print(f"   ⚠ 旧 apps.json 里没有 {cfg['repo']}，直接跳过")
+                continue
+            print(f"   保留旧版 {old.get('name')} {old.get('version')}")
+            apps.append(old)
+    apps.sort(key=lambda a: a["name"].lower())
     source = {
         "name": existing.get("name", "养乐多的源"),
         "identifier": existing.get("identifier", "dev.yakult00.source"),
