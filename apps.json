@@ -56,6 +56,55 @@
       ]
     },
     {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "iPhone 本机运行 CarPlay",
+      "localizedDescription": "在同一台 iPhone 上启动、显示和触控本机 CarPlay：直接在 iPhone 上用导航、音乐等 CarPlay 应用，也可把画面送到同一局域网的车机浏览器、平板、电脑或另一台手机，浏览器接收支持触控回传。需要 arm64 iPhone/iPad、iOS/iPadOS 16.0 及以上；安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/xmz28/CarWithin",
+      "iconURL": "https://cdn.jsdelivr.net/gh/xmz28/CarWithin@v1.0.7/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.7",
+      "versionDate": "2026-12-01",
+      "versionDescription": "# CarWithin 1.0.7（19）\n\n- **凯越 625X**修复仪表投屏握手，一台实车已确认 640×480 出画。打开仪表互联页面，加入仪表 Wi-Fi，选择「凯越 625X」后启动 CarPlay，无需扫码。其他固件和长时间运行仍待验证。\n- **九号 4.3 寸**支持蓝牙配对与自动唤醒。收到有效仪表心跳后才发画面，失联后自动停发。\n- **仪表预设**新增本田 NS150LA、NS125LA ABS 5 寸 TFT，以及张雪 500RR 25／26 款实验档。\n- **CarPlay 画面**支持按输出调整显示区域，修复画中画关闭后有时无法重新开启的问题。\n- **BMS 卡片**新增大字样式、拖动布局和剩余／总容量显示，支持电岭只读接入及小哈广播电量。\n\n两款本田均已有贡献者实车出画记录。九号 4.3 寸的长时间黑屏或重启、张雪各年款及新 BMS 设备仍需对应硬件复测。小哈仅提供电量，后台刷新受 iOS 蓝牙广播限制。\n\n## 安装与更新\n\n下载 `CarWithin-1.0.7-unsigned.ipa` 并自行签名。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。最低部署目标为 iOS/iPadOS 16.0，旧系统仍需实测。\n\n附件包括未签名 IPA、对应源码、`ios-update.json` 和 `SHA256SUMS`。",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
+      "size": 4309572,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-01",
+          "publishedAt": "2026-12-01T09:11:52Z",
+          "buildVersion": "19",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
+          "size": 4309572,
+          "minOSVersion": "16.0",
+          "localizedDescription": "# CarWithin 1.0.7（19）\n\n- **凯越 625X**修复仪表投屏握手，一台实车已确认 640×480 出画。打开仪表互联页面，加入仪表 Wi-Fi，选择「凯越 625X」后启动 CarPlay，无需扫码。其他固件和长时间运行仍待验证。\n- **九号 4.3 寸**支持蓝牙配对与自动唤醒。收到有效仪表心跳后才发画面，失联后自动停发。\n- **仪表预设**新增本田 NS150LA、NS125LA ABS 5 寸 TFT，以及张雪 500RR 25／26 款实验档。\n- **CarPlay 画面**支持按输出调整显示区域，修复画中画关闭后有时无法重新开启的问题。\n- **BMS 卡片**新增大字样式、拖动布局和剩余／总容量显示，支持电岭只读接入及小哈广播电量。\n\n两款本田均已有贡献者实车出画记录。九号 4.3 寸的长时间黑屏或重启、张雪各年款及新 BMS 设备仍需对应硬件复测。小哈仅提供电量，后台刷新受 iOS 蓝牙广播限制。\n\n## 安装与更新\n\n下载 `CarWithin-1.0.7-unsigned.ipa` 并自行签名。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。最低部署目标为 iOS/iPadOS 16.0，旧系统仍需实测。\n\n附件包括未签名 IPA、对应源码、`ios-update.json` 和 `SHA256SUMS`。"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "1.0.7",
+              "date": "2026-12-01",
+              "publishedAt": "2026-12-01T09:11:52Z",
+              "buildVersion": "19",
+              "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
+              "size": 4309572,
+              "minOSVersion": "16.0",
+              "localizedDescription": "# CarWithin 1.0.7（19）\n\n- **凯越 625X**修复仪表投屏握手，一台实车已确认 640×480 出画。打开仪表互联页面，加入仪表 Wi-Fi，选择「凯越 625X」后启动 CarPlay，无需扫码。其他固件和长时间运行仍待验证。\n- **九号 4.3 寸**支持蓝牙配对与自动唤醒。收到有效仪表心跳后才发画面，失联后自动停发。\n- **仪表预设**新增本田 NS150LA、NS125LA ABS 5 寸 TFT，以及张雪 500RR 25／26 款实验档。\n- **CarPlay 画面**支持按输出调整显示区域，修复画中画关闭后有时无法重新开启的问题。\n- **BMS 卡片**新增大字样式、拖动布局和剩余／总容量显示，支持电岭只读接入及小哈广播电量。\n\n两款本田均已有贡献者实车出画记录。九号 4.3 寸的长时间黑屏或重启、张雪各年款及新 BMS 设备仍需对应硬件复测。小哈仅提供电量，后台刷新受 iOS 蓝牙广播限制。\n\n## 安装与更新\n\n下载 `CarWithin-1.0.7-unsigned.ipa` 并自行签名。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。最低部署目标为 iOS/iPadOS 16.0，旧系统仍需实测。\n\n附件包括未签名 IPA、对应源码、`ios-update.json` 和 `SHA256SUMS`。"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huamidev",
