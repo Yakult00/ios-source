@@ -68,22 +68,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.8",
-      "versionDate": "2026-12-02",
-      "versionDescription": "## CarWithin iOS 1.0.8\n\n- **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。\n- **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。\n- **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。\n- **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR 曼岛Ⅱ另有独立 H.264 实验档。\n- 设置里的「车辆」改为「车辆名称与按钮」，补充开发与测试贡献名单。\n\n构建 20，支持 iOS／iPadOS 16 或更新版本。IPA 未签名，请自行签名安装。覆盖安装时请沿用原来的签名后 Bundle ID。",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
-      "size": 4434029,
+      "version": "1.0.9",
+      "versionDate": "2026-12-03",
+      "versionDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 ANT 实板待验证。\n\n下载 `CarWithin-1.0.9-unsigned.ipa` 后自行签名安装。覆盖安装请沿用旧版最终 Bundle ID 和兼容的签名配置。最低安装系统为 iOS／iPadOS 16.0。\n\n本次发布包含 iOS 附件。Android APK 补传前，可从 [Android 1.0.7 发布页](https://github.com/xmz28/CarWithin/releases/tag/android-v1.0.7) 下载现有版本。",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
+      "size": 4475283,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "1.0.8",
-          "date": "2026-12-02",
-          "publishedAt": "2026-12-02T08:48:42Z",
-          "buildVersion": "20",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
-          "size": 4434029,
+          "version": "1.0.9",
+          "date": "2026-12-03",
+          "publishedAt": "2026-12-03T08:07:57Z",
+          "buildVersion": "21",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
+          "size": 4475283,
           "minOSVersion": "16.0",
-          "localizedDescription": "## CarWithin iOS 1.0.8\n\n- **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。\n- **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。\n- **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。\n- **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR 曼岛Ⅱ另有独立 H.264 实验档。\n- 设置里的「车辆」改为「车辆名称与按钮」，补充开发与测试贡献名单。\n\n构建 20，支持 iOS／iPadOS 16 或更新版本。IPA 未签名，请自行签名安装。覆盖安装时请沿用原来的签名后 Bundle ID。"
+          "localizedDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 ANT 实板待验证。\n\n下载 `CarWithin-1.0.9-unsigned.ipa` 后自行签名安装。覆盖安装请沿用旧版最终 Bundle ID 和兼容的签名配置。最低安装系统为 iOS／iPadOS 16.0。\n\n本次发布包含 iOS 附件。Android APK 补传前，可从 [Android 1.0.7 发布页](https://github.com/xmz28/CarWithin/releases/tag/android-v1.0.7) 下载现有版本。"
         }
       ],
       "releaseChannels": [
@@ -91,14 +91,14 @@
           "track": "stable",
           "releases": [
             {
-              "version": "1.0.8",
-              "date": "2026-12-02",
-              "publishedAt": "2026-12-02T08:48:42Z",
-              "buildVersion": "20",
-              "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
-              "size": 4434029,
+              "version": "1.0.9",
+              "date": "2026-12-03",
+              "publishedAt": "2026-12-03T08:07:57Z",
+              "buildVersion": "21",
+              "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
+              "size": 4475283,
               "minOSVersion": "16.0",
-              "localizedDescription": "## CarWithin iOS 1.0.8\n\n- **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。\n- **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。\n- **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。\n- **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR 曼岛Ⅱ另有独立 H.264 实验档。\n- 设置里的「车辆」改为「车辆名称与按钮」，补充开发与测试贡献名单。\n\n构建 20，支持 iOS／iPadOS 16 或更新版本。IPA 未签名，请自行签名安装。覆盖安装时请沿用原来的签名后 Bundle ID。"
+              "localizedDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 ANT 实板待验证。\n\n下载 `CarWithin-1.0.9-unsigned.ipa` 后自行签名安装。覆盖安装请沿用旧版最终 Bundle ID 和兼容的签名配置。最低安装系统为 iOS／iPadOS 16.0。\n\n本次发布包含 iOS 附件。Android APK 补传前，可从 [Android 1.0.7 发布页](https://github.com/xmz28/CarWithin/releases/tag/android-v1.0.7) 下载现有版本。"
             }
           ]
         }
