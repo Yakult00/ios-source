@@ -33,12 +33,6 @@
     "version_from_tag": true
   },
   {
-    "repo": "Reukix/Reloc",
-    "subtitle": "外设级定位模拟",
-    "description": "运行在 iPhone 本机的外设级定位模拟工具，通过本机回环实现 iAP2 / MFi-v3 / NMEA 外设定位注入。支持定格定位、GCJ-02/WGS-84 双向纠偏、后台保活；iOS 27+ 支持本机直接配对（免电脑）。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/Reukix/Reloc",
-    "iconURL": "https://cdn.jsdelivr.net/gh/Reukix/Reloc@v1.0.0/Reloc/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
-  },
-  {
     "repo": "xmz28/CarWithin",
     "subtitle": "iPhone 本机运行 CarPlay",
     "description": "在同一台 iPhone 上启动、显示和触控本机 CarPlay：直接在 iPhone 上用导航、音乐等 CarPlay 应用，也可把画面送到同一局域网的车机浏览器、平板、电脑或另一台手机，浏览器接收支持触控回传。需要 arm64 iPhone/iPad、iOS/iPadOS 16.0 及以上；安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/xmz28/CarWithin",
