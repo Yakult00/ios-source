@@ -51,5 +51,12 @@
     "description": "跨平台 Bilibili 第三方客户端，专注观看体验。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/CKopoer/BiliSail",
     "iconURL": "https://cdn.jsdelivr.net/gh/CKopoer/BiliSail@master/assets/branding/app_icon.png",
     "category": "entertainment"
+  },
+  {
+    "repo": "ChrisMack32/Locus",
+    "subtitle": "iPhone 定位传送",
+    "description": "免费开源的 iPhone 定位传送：点地图、搜地点或规划路线，把模拟坐标通过苹果开发者定位服务注入 locationd，系统级生效。需要 LocalDevVPN 与配对（iOS 27 本机配对，iOS 18–26 导入 RPPairing 文件）；LiveContainer 内可用。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：MIT · 项目主页：https://github.com/ChrisMack32/Locus",
+    "iconURL": "https://cdn.jsdelivr.net/gh/Yakult00/ios-source@main/icons/Locus.png",
+    "category": "entertainment"
   }
 ]
