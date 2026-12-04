@@ -43,5 +43,19 @@
     "subtitle": "iPhone 本机运行 CarPlay",
     "description": "在同一台 iPhone 上启动、显示和触控本机 CarPlay：直接在 iPhone 上用导航、音乐等 CarPlay 应用，也可把画面送到同一局域网的车机浏览器、平板、电脑或另一台手机，浏览器接收支持触控回传。需要 arm64 iPhone/iPad、iOS/iPadOS 16.0 及以上；安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/xmz28/CarWithin",
     "iconURL": "https://cdn.jsdelivr.net/gh/xmz28/CarWithin@v1.0.7/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  {
+    "repo": "Wow-CaiCai/Coda",
+    "subtitle": "多平台原生音乐客户端",
+    "description": "独立维护的原生音乐客户端，支持网易云音乐、QQ 音乐、酷狗音乐与汽水音乐，各平台能力不同。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/Wow-CaiCai/Coda",
+    "iconURL": "https://cdn.jsdelivr.net/gh/Wow-CaiCai/Coda@main/docs/assets/icon.png",
+    "category": "entertainment"
+  },
+  {
+    "repo": "CKopoer/BiliSail",
+    "subtitle": "B站第三方客户端",
+    "description": "跨平台 Bilibili 第三方客户端，专注观看体验。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/CKopoer/BiliSail",
+    "iconURL": "https://cdn.jsdelivr.net/gh/CKopoer/BiliSail@master/assets/branding/app_icon.png",
+    "category": "entertainment"
   }
 ]
