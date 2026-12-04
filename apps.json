@@ -404,7 +404,7 @@
       "developerName": "kolbicz",
       "subtitle": "文件浏览器与缓存清理",
       "localizedDescription": "iOS 26/27 的文件浏览器、应用数据管理与缓存清理，无需越狱。需要 iOS 27 或 iOS 26.0–26.7.2；签名时须保留 App Group 权限。\n\n项目主页：https://github.com/kolbicz/WQFiles",
-      "iconURL": "",
+      "iconURL": "https://cdn.jsdelivr.net/gh/kolbicz/WQFiles@main/icons/AppIcon1024.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "appPermissions": {
