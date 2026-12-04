@@ -8,7 +8,8 @@
   {
     "description": "iOS 26/27 的文件浏览器、应用数据管理与缓存清理，无需越狱。需要 iOS 27 或 iOS 26.0–26.7.2；签名时须保留 App Group 权限。\n\n项目主页：https://github.com/kolbicz/WQFiles",
     "repo": "kolbicz/WQFiles",
-    "subtitle": "文件浏览器与缓存清理"
+    "subtitle": "文件浏览器与缓存清理",
+    "iconURL": "https://cdn.jsdelivr.net/gh/kolbicz/WQFiles@main/icons/AppIcon1024.png"
   },
   {
     "description": "Apple Wallet 卡片样式与锁屏密码主题工具。\n\n开源协议：MIT · 项目主页：https://github.com/Mak5er/AirCard-iOS",
