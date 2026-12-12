@@ -66,5 +66,11 @@
     "description": "在 iPhone 和 iPad 上运行完整的 Android 系统：基于 Kernarium 运行时，真实 Linux 内核在 iOS 上原生运行，只转译应用代码，图形走 Metal。需要 iOS 26.0 及以上；免费 Apple ID 下 Android 可用内存较少，JIT 可选（实验性）。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-2.0 · 项目主页：https://github.com/imxieyi/Kernarium",
     "iconURL": "https://cdn.jsdelivr.net/gh/imxieyi/Kernarium@main/sideload/andarium.png",
     "category": "entertainment"
+  },
+  {
+    "repo": "huami1314/Facet",
+    "subtitle": "Wallet 卡面与系统自定义",
+    "description": "iOS Wallet 卡面、状态栏与系统自定义工具，支持 iOS 16.0–27.3 RC。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/huami1314/Facet",
+    "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/Facet@main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
   }
 ]
