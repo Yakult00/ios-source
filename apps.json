@@ -264,22 +264,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.2.2",
+      "version": "0.2.3",
       "versionDate": "2026-12-14",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-      "size": 1549340,
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "size": 1597951,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "0.2.2",
+          "version": "0.2.3",
           "date": "2026-12-14",
-          "publishedAt": "2026-12-14T10:12:54Z",
+          "publishedAt": "2026-12-14T12:46:40Z",
           "buildVersion": "1",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-          "size": 1549340,
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951,
           "minOSVersion": "16.0",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it."
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart."
         }
       ],
       "releaseChannels": [
@@ -287,14 +287,14 @@
           "track": "stable",
           "releases": [
             {
-              "version": "0.2.2",
+              "version": "0.2.3",
               "date": "2026-12-14",
-              "publishedAt": "2026-12-14T10:12:54Z",
+              "publishedAt": "2026-12-14T12:46:40Z",
               "buildVersion": "1",
-              "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-              "size": 1549340,
+              "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+              "size": 1597951,
               "minOSVersion": "16.0",
-              "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it."
+              "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart."
             }
           ]
         }
@@ -509,22 +509,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.9.71",
-      "versionDate": "2026-12-13",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in [0.9.70](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70): no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-      "size": 3893984,
+      "version": "0.9.72",
+      "versionDate": "2026-12-14",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works.\n- **Go to Path history:** Go to Path is now a sheet. Under the path field it lists the last 20 paths you opened there, newest first: tap one to open it again; remove one with its ×, a swipe or a long press.\n- **Go to Path locations:** the same sheet lists the roots the sandbox escapes reach, to jump straight there: `/private/var/mobile/Containers`, `Media` and `Library` (Library on iOS 26 and later).\n\n## Changed\n\n- **New installations start with Flow:** the Flow Home layout, Favorites at the top and Reopen Last Folder off. Updates keep the settings you have.\n- **Favorites in Flow:** they are cards that match Flow's Tools buttons, with a star and the folder name. VoiceOver reads their names.\n\n## Fixed\n\n- **iOS 15: Cache Cleaner and other changes failed (#102).** iOS 15 refuses the step-by-ste",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "size": 3983302,
       "minOSVersion": "15.0",
       "versions": [
         {
-          "version": "0.9.71",
-          "date": "2026-12-13",
-          "publishedAt": "2026-12-13T16:35:50Z",
-          "buildVersion": "137",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984,
+          "version": "0.9.72",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T12:59:46Z",
+          "buildVersion": "138",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
           "minOSVersion": "15.0",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in [0.9.70](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70): no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later."
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works.\n- **Go to Path history:** Go to Path is now a sheet. Under the path field it lists the last 20 paths you opened there, newest first: tap one to open it again; remove one with its ×, a swipe or a long press.\n- **Go to Path locations:** the same sheet lists the roots the sandbox escapes reach, to jump straight there: `/private/var/mobile/Containers`, `Media` and `Library` (Library on iOS 26 and later).\n\n## Changed\n\n- **New installations start with Flow:** the Flow Home layout, Favorites at the top and Reopen Last Folder off. Updates keep the settings you have.\n- **Favorites in Flow:** they are cards that match Flow's Tools buttons, with a star and the folder name. VoiceOver reads their names.\n\n## Fixed\n\n- **iOS 15: Cache Cleaner and other changes failed (#102).** iOS 15 refuses the step-by-ste"
         }
       ],
       "releaseChannels": [
@@ -532,14 +532,14 @@
           "track": "stable",
           "releases": [
             {
-              "version": "0.9.71",
-              "date": "2026-12-13",
-              "publishedAt": "2026-12-13T16:35:50Z",
-              "buildVersion": "137",
-              "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-              "size": 3893984,
+              "version": "0.9.72",
+              "date": "2026-12-14",
+              "publishedAt": "2026-12-14T12:59:46Z",
+              "buildVersion": "138",
+              "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+              "size": 3983302,
               "minOSVersion": "15.0",
-              "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in [0.9.70](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70): no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later."
+              "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works.\n- **Go to Path history:** Go to Path is now a sheet. Under the path field it lists the last 20 paths you opened there, newest first: tap one to open it again; remove one with its ×, a swipe or a long press.\n- **Go to Path locations:** the same sheet lists the roots the sandbox escapes reach, to jump straight there: `/private/var/mobile/Containers`, `Media` and `Library` (Library on iOS 26 and later).\n\n## Changed\n\n- **New installations start with Flow:** the Flow Home layout, Favorites at the top and Reopen Last Folder off. Updates keep the settings you have.\n- **Favorites in Flow:** they are cards that match Flow's Tools buttons, with a star and the folder name. VoiceOver reads their names.\n\n## Fixed\n\n- **iOS 15: Cache Cleaner and other changes failed (#102).** iOS 15 refuses the step-by-ste"
             }
           ]
         }
