@@ -1,8 +1,8 @@
 [
   {
-    "description": "MobileGestalt 编辑器，可调整区域码、设备预设、备份配置。需要 iOS 26.0 及以上；安装包来自上游 GitHub Release。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/huamidev/GestaltX",
-    "iconURL": "https://cdn.jsdelivr.net/gh/huamidev/GestaltX@v1.0.7/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-    "repo": "huamidev/GestaltX",
+    "description": "MobileGestalt 编辑器，可调整区域码、设备预设、备份配置。需要 iOS 26.0 及以上；安装包来自上游 GitHub Release。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/huami1314/GestaltX",
+    "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/GestaltX@v1.0.7/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "repo": "huami1314/GestaltX",
     "subtitle": "MobileGestalt 编辑器"
   },
   {
@@ -72,5 +72,11 @@
     "subtitle": "Wallet 卡面与系统自定义",
     "description": "iOS Wallet 卡面、状态栏与系统自定义工具，支持 iOS 16.0–27.3 RC。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/huami1314/Facet",
     "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/Facet@main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  {
+    "repo": "huami1314/BattLab",
+    "subtitle": "电池底层遥测体检",
+    "description": "手机端电池底层遥测体检，纯只读分析系统日志。\n开源协议：GPL-3.0\n上游仓库：https://github.com/huami1314/BattLab",
+    "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/BattLab@main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
   }
 ]
