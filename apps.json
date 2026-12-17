@@ -105,6 +105,55 @@
       ]
     },
     {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "电池底层遥测体检",
+      "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志。\n开源协议：GPL-3.0\n上游仓库：https://github.com/huami1314/BattLab",
+      "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/BattLab@main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.2",
+      "versionDate": "2026-12-16",
+      "versionDescription": "BattLab v0.1.2",
+      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+      "size": 269082,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16",
+          "publishedAt": "2026-12-16T08:41:41Z",
+          "buildVersion": "3",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "minOSVersion": "16.0",
+          "localizedDescription": "BattLab v0.1.2"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "0.1.2",
+              "date": "2026-12-16",
+              "publishedAt": "2026-12-16T08:41:41Z",
+              "buildVersion": "3",
+              "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+              "size": 269082,
+              "minOSVersion": "16.0",
+              "localizedDescription": "BattLab v0.1.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
@@ -303,10 +352,10 @@
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huamidev",
+      "developerName": "huami1314",
       "subtitle": "MobileGestalt 编辑器",
-      "localizedDescription": "MobileGestalt 编辑器，可调整区域码、设备预设、备份配置。需要 iOS 26.0 及以上；安装包来自上游 GitHub Release。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/huamidev/GestaltX",
-      "iconURL": "https://cdn.jsdelivr.net/gh/huamidev/GestaltX@v1.0.7/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "localizedDescription": "MobileGestalt 编辑器，可调整区域码、设备预设、备份配置。需要 iOS 26.0 及以上；安装包来自上游 GitHub Release。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/huami1314/GestaltX",
+      "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/GestaltX@v1.0.7/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
       "appPermissions": {
