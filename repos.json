@@ -78,5 +78,11 @@
     "subtitle": "电池底层遥测体检",
     "description": "手机端电池底层遥测体检，纯只读分析系统日志。\n开源协议：GPL-3.0\n上游仓库：https://github.com/huami1314/BattLab",
     "iconURL": "https://cdn.jsdelivr.net/gh/huami1314/BattLab@main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+  },
+  {
+    "repo": "soci-art/3uFPSync-iOS",
+    "subtitle": "永久安装 LocalDevVPN，内置回环",
+    "description": "移植上游 3uFPSync 项目，可以在 iOS 上永久性安装 LocalDevVPN，内置回环；安装的时候需要 WiFi，之后连接内置回环即可。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：MIT · 项目主页：https://github.com/soci-art/3uFPSync-iOS",
+    "iconURL": "https://cdn.jsdelivr.net/gh/soci-art/3uFPSync-iOS@main/FPSync/Assets.xcassets/AppIcon.appiconset/icon-light.png"
   }
 ]
