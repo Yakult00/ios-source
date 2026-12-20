@@ -546,6 +546,55 @@
       ]
     },
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "免越狱美化工具箱",
+      "localizedDescription": "iPhone/iPad 免越狱美化工具箱，支持 iOS 26–27.3：图标主题、壁纸、状态栏、分辨率、角标、拨号与密码键盘主题、清理、Wallet 卡面与 Liquid Glass。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/Mikasa-san/Samae",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Mikasa-san/Samae@main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.6",
+      "versionDate": "2026-12-20",
+      "versionDescription": "# ✨ Samae 2.6\r\n\r\n## 🧩 New tool — UIKit\r\n- Private UIKit preference keys, writable per-app or globally, with an app picker that shows real app icons.\r\n- Liquid Glass / Solarium tuning: background fills, specular-highlight and unfocused-border opacity, override sliders and min/max transform thresholds.\r\n- Human-readable names for every key (no raw key strings), fully localized.\r\n\r\n## 🔄 New tool — Software Updates\r\n- softwareupdateservicesd keys grouped into Auto Update, Install & Delay, Version & MDM, Battery & Power, Space & Reserve, Splat & Rollback, SSO & Personalization and Advanced & Testing — with clear named options, fully localized.\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New groups: Display, Device, Intelligence, Dynamic Island, Always-On Display (flipbook + vibrancy), Action Button, Camera Control, HDR Photo Display, Pulse Width Modulation, DisplayPort Output, Audio Mix, Apple Pencil, Advanced.\r\n- Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Generative Model Systems.\r\n- Apple Internal Features, Internal Build, Security Research Device, Internal Settings Bundle, Store Demo Mode.\r\n- Large raw MobileGestalt key reference added; routed through MCMExploit's class-7 token; automatic backup & restore of your original CacheExtra.\r\n\r\n## 🌐 Region & model spoofing\r\n- Region picker: Keep Current / US / Hong Kong / Japan / China / Taiwan / UK / Canada.\r\n- ProductType and A-number pickers for iPhone 18 Pro / Pro Max / Air.\r\n\r\n## 📶 New tool — OTA Update blocker\r\n- Sets SUQueryCustomerBuilds in softwareupdateservicesd and MobileSoftwareUpdate, and marks the device internal so iOS finds no signed OTAs — with a one-tap restore.\r\n\r\n## 🫧 Liquid Glass\r\n- New live preview with an iOS 27 compatibility warning.\r\n- Keys: Disable Liquid Glass, Solarium Fallback, Outer Refraction, Solarium HDR, build-check — plus 4 new ones: disable all specular highlights, remove clear-glass / dock / search-field",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
+      "size": 8113947,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-20",
+          "publishedAt": "2026-12-20T11:53:36Z",
+          "buildVersion": "1",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
+          "size": 8113947,
+          "minOSVersion": "26.0",
+          "localizedDescription": "# ✨ Samae 2.6\r\n\r\n## 🧩 New tool — UIKit\r\n- Private UIKit preference keys, writable per-app or globally, with an app picker that shows real app icons.\r\n- Liquid Glass / Solarium tuning: background fills, specular-highlight and unfocused-border opacity, override sliders and min/max transform thresholds.\r\n- Human-readable names for every key (no raw key strings), fully localized.\r\n\r\n## 🔄 New tool — Software Updates\r\n- softwareupdateservicesd keys grouped into Auto Update, Install & Delay, Version & MDM, Battery & Power, Space & Reserve, Splat & Rollback, SSO & Personalization and Advanced & Testing — with clear named options, fully localized.\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New groups: Display, Device, Intelligence, Dynamic Island, Always-On Display (flipbook + vibrancy), Action Button, Camera Control, HDR Photo Display, Pulse Width Modulation, DisplayPort Output, Audio Mix, Apple Pencil, Advanced.\r\n- Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Generative Model Systems.\r\n- Apple Internal Features, Internal Build, Security Research Device, Internal Settings Bundle, Store Demo Mode.\r\n- Large raw MobileGestalt key reference added; routed through MCMExploit's class-7 token; automatic backup & restore of your original CacheExtra.\r\n\r\n## 🌐 Region & model spoofing\r\n- Region picker: Keep Current / US / Hong Kong / Japan / China / Taiwan / UK / Canada.\r\n- ProductType and A-number pickers for iPhone 18 Pro / Pro Max / Air.\r\n\r\n## 📶 New tool — OTA Update blocker\r\n- Sets SUQueryCustomerBuilds in softwareupdateservicesd and MobileSoftwareUpdate, and marks the device internal so iOS finds no signed OTAs — with a one-tap restore.\r\n\r\n## 🫧 Liquid Glass\r\n- New live preview with an iOS 27 compatibility warning.\r\n- Keys: Disable Liquid Glass, Solarium Fallback, Outer Refraction, Solarium HDR, build-check — plus 4 new ones: disable all specular highlights, remove clear-glass / dock / search-field"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "2.6",
+              "date": "2026-12-20",
+              "publishedAt": "2026-12-20T11:53:36Z",
+              "buildVersion": "1",
+              "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
+              "size": 8113947,
+              "minOSVersion": "26.0",
+              "localizedDescription": "# ✨ Samae 2.6\r\n\r\n## 🧩 New tool — UIKit\r\n- Private UIKit preference keys, writable per-app or globally, with an app picker that shows real app icons.\r\n- Liquid Glass / Solarium tuning: background fills, specular-highlight and unfocused-border opacity, override sliders and min/max transform thresholds.\r\n- Human-readable names for every key (no raw key strings), fully localized.\r\n\r\n## 🔄 New tool — Software Updates\r\n- softwareupdateservicesd keys grouped into Auto Update, Install & Delay, Version & MDM, Battery & Power, Space & Reserve, Splat & Rollback, SSO & Personalization and Advanced & Testing — with clear named options, fully localized.\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New groups: Display, Device, Intelligence, Dynamic Island, Always-On Display (flipbook + vibrancy), Action Button, Camera Control, HDR Photo Display, Pulse Width Modulation, DisplayPort Output, Audio Mix, Apple Pencil, Advanced.\r\n- Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Generative Model Systems.\r\n- Apple Internal Features, Internal Build, Security Research Device, Internal Settings Bundle, Store Demo Mode.\r\n- Large raw MobileGestalt key reference added; routed through MCMExploit's class-7 token; automatic backup & restore of your original CacheExtra.\r\n\r\n## 🌐 Region & model spoofing\r\n- Region picker: Keep Current / US / Hong Kong / Japan / China / Taiwan / UK / Canada.\r\n- ProductType and A-number pickers for iPhone 18 Pro / Pro Max / Air.\r\n\r\n## 📶 New tool — OTA Update blocker\r\n- Sets SUQueryCustomerBuilds in softwareupdateservicesd and MobileSoftwareUpdate, and marks the device internal so iOS finds no signed OTAs — with a one-tap restore.\r\n\r\n## 🫧 Liquid Glass\r\n- New live preview with an iOS 27 compatibility warning.\r\n- Keys: Disable Liquid Glass, Solarium Fallback, Outer Refraction, Solarium HDR, build-check — plus 4 new ones: disable all specular highlights, remove clear-glass / dock / search-field"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "SlotBound",
       "bundleIdentifier": "com.yakult00.slotbound",
       "developerName": "Yakult00",
