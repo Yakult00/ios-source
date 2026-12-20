@@ -84,5 +84,11 @@
     "subtitle": "永久安装 LocalDevVPN，内置回环",
     "description": "移植上游 3uFPSync 项目，可以在 iOS 上永久性安装 LocalDevVPN，内置回环；安装的时候需要 WiFi，之后连接内置回环即可。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：MIT · 项目主页：https://github.com/soci-art/3uFPSync-iOS",
     "iconURL": "https://cdn.jsdelivr.net/gh/soci-art/3uFPSync-iOS@main/FPSync/Assets.xcassets/AppIcon.appiconset/icon-light.png"
+  },
+  {
+    "repo": "Mikasa-san/Samae",
+    "subtitle": "免越狱美化工具箱",
+    "description": "iPhone/iPad 免越狱美化工具箱，支持 iOS 26–27.3：图标主题、壁纸、状态栏、分辨率、角标、拨号与密码键盘主题、清理、Wallet 卡面与 Liquid Glass。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/Mikasa-san/Samae",
+    "iconURL": "https://cdn.jsdelivr.net/gh/Mikasa-san/Samae@main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
   }
 ]
