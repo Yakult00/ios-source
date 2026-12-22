@@ -448,6 +448,55 @@
       ]
     },
     {
+      "name": "iap2loc",
+      "bundleIdentifier": "io.github.d1ngtalk.iap2loc",
+      "developerName": "D1ngtalk",
+      "subtitle": "iPhone 虚拟定位",
+      "localizedDescription": "iOS 虚拟定位工具（bundled 版，内置 MFi 身份）：通过 iAP2 协议向本机下发定位，单点定位、路径模拟、手绘路径、GPX 导入、路网规划与系统定位生效检查，无需电脑或蓝牙配对。需要 iOS 16.0 及以上；安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/D1ngtalk/iap2loc",
+      "iconURL": "https://cdn.jsdelivr.net/gh/D1ngtalk/iap2loc@main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.4",
+      "versionDate": "2026-12-14",
+      "versionDescription": "## v0.2.4\r\n**iOS 版现已支持一键刷新定位缓存、画中画操作引导及灵动岛交互**\r\n\r\n### iOS\r\n- 新增定位缓存刷新功能，配合快捷指令和画中画引导完成定位刷新\r\n- 新增灵动岛及实时活动交互，支持查看定位信息、调整移动速度、暂停及恢复移动\r\n- 新增英文支持，支持跟随系统语言或手动切换\r\n- 优化定位生效判定，提高高速移动时的稳定性\r\n- 优化界面动画及滚动流畅度\r\n- 修复坐标系切换导致的定位偏移及其他已知问题\r\n\r\n### iOS\r\n- Added guided location cache refresh with Shortcuts and Picture in Picture\r\n- Added interactive Dynamic Island and Live Activities with location details, speed controls, and pause/resume support\r\n- Added English localization with automatic system language detection and manual language selection\r\n- Improved location verification stability during high-speed movement\r\n- Improved animation and scrolling performance\r\n- Fixed location offsets caused by coordinate system switching and other known issues\r\n\r\n---\r\n\r\nbundled 版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹，iOS 版可在应用内导入。\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder. On iOS, these files can be imported directly within the app.",
+      "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.4/iap2loc-ios-bundled.ipa",
+      "size": 4484945,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "0.2.4",
+          "date": "2026-12-14",
+          "publishedAt": "2026-12-14T02:25:59Z",
+          "buildVersion": "2540.1.49",
+          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.4/iap2loc-ios-bundled.ipa",
+          "size": 4484945,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## v0.2.4\r\n**iOS 版现已支持一键刷新定位缓存、画中画操作引导及灵动岛交互**\r\n\r\n### iOS\r\n- 新增定位缓存刷新功能，配合快捷指令和画中画引导完成定位刷新\r\n- 新增灵动岛及实时活动交互，支持查看定位信息、调整移动速度、暂停及恢复移动\r\n- 新增英文支持，支持跟随系统语言或手动切换\r\n- 优化定位生效判定，提高高速移动时的稳定性\r\n- 优化界面动画及滚动流畅度\r\n- 修复坐标系切换导致的定位偏移及其他已知问题\r\n\r\n### iOS\r\n- Added guided location cache refresh with Shortcuts and Picture in Picture\r\n- Added interactive Dynamic Island and Live Activities with location details, speed controls, and pause/resume support\r\n- Added English localization with automatic system language detection and manual language selection\r\n- Improved location verification stability during high-speed movement\r\n- Improved animation and scrolling performance\r\n- Fixed location offsets caused by coordinate system switching and other known issues\r\n\r\n---\r\n\r\nbundled 版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹，iOS 版可在应用内导入。\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder. On iOS, these files can be imported directly within the app."
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "0.2.4",
+              "date": "2026-12-14",
+              "publishedAt": "2026-12-14T02:25:59Z",
+              "buildVersion": "2540.1.49",
+              "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.4/iap2loc-ios-bundled.ipa",
+              "size": 4484945,
+              "minOSVersion": "16.0",
+              "localizedDescription": "## v0.2.4\r\n**iOS 版现已支持一键刷新定位缓存、画中画操作引导及灵动岛交互**\r\n\r\n### iOS\r\n- 新增定位缓存刷新功能，配合快捷指令和画中画引导完成定位刷新\r\n- 新增灵动岛及实时活动交互，支持查看定位信息、调整移动速度、暂停及恢复移动\r\n- 新增英文支持，支持跟随系统语言或手动切换\r\n- 优化定位生效判定，提高高速移动时的稳定性\r\n- 优化界面动画及滚动流畅度\r\n- 修复坐标系切换导致的定位偏移及其他已知问题\r\n\r\n### iOS\r\n- Added guided location cache refresh with Shortcuts and Picture in Picture\r\n- Added interactive Dynamic Island and Live Activities with location details, speed controls, and pause/resume support\r\n- Added English localization with automatic system language detection and manual language selection\r\n- Improved location verification stability during high-speed movement\r\n- Improved animation and scrolling performance\r\n- Fixed location offsets caused by coordinate system switching and other known issues\r\n\r\n---\r\n\r\nbundled 版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹，iOS 版可在应用内导入。\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder. On iOS, these files can be imported directly within the app."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
@@ -656,22 +705,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.9.80",
-      "versionDate": "2026-12-20",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's s",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-      "size": 4250537,
+      "version": "0.9.90",
+      "versionDate": "2026-12-22",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "size": 4304521,
       "minOSVersion": "15.0",
       "versions": [
         {
-          "version": "0.9.80",
-          "date": "2026-12-20",
-          "publishedAt": "2026-12-20T15:32:46Z",
-          "buildVersion": "143",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537,
+          "version": "0.9.90",
+          "date": "2026-12-22",
+          "publishedAt": "2026-12-22T12:24:13Z",
+          "buildVersion": "144",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
           "minOSVersion": "15.0",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's s"
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer"
         }
       ],
       "releaseChannels": [
@@ -679,14 +728,14 @@
           "track": "stable",
           "releases": [
             {
-              "version": "0.9.80",
-              "date": "2026-12-20",
-              "publishedAt": "2026-12-20T15:32:46Z",
-              "buildVersion": "143",
-              "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-              "size": 4250537,
+              "version": "0.9.90",
+              "date": "2026-12-22",
+              "publishedAt": "2026-12-22T12:24:13Z",
+              "buildVersion": "144",
+              "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+              "size": 4304521,
               "minOSVersion": "15.0",
-              "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's s"
+              "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer"
             }
           ]
         }
