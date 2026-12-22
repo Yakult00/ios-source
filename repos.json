@@ -90,5 +90,12 @@
     "subtitle": "免越狱美化工具箱",
     "description": "iPhone/iPad 免越狱美化工具箱，支持 iOS 26–27.3：图标主题、壁纸、状态栏、分辨率、角标、拨号与密码键盘主题、清理、Wallet 卡面与 Liquid Glass。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/Mikasa-san/Samae",
     "iconURL": "https://cdn.jsdelivr.net/gh/Mikasa-san/Samae@main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  {
+    "repo": "D1ngtalk/iap2loc",
+    "subtitle": "iPhone 虚拟定位",
+    "description": "iOS 虚拟定位工具（bundled 版，内置 MFi 身份）：通过 iAP2 协议向本机下发定位，单点定位、路径模拟、手绘路径、GPX 导入、路网规划与系统定位生效检查，无需电脑或蓝牙配对。需要 iOS 16.0 及以上；安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/D1ngtalk/iap2loc",
+    "iconURL": "https://cdn.jsdelivr.net/gh/D1ngtalk/iap2loc@main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "asset_include": "ios-bundled.ipa"
   }
 ]
