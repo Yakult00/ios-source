@@ -411,22 +411,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.2.0",
+      "version": "1.2.4",
       "versionDate": "2026-12-22",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-      "size": 7135513,
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
       "minOSVersion": "26.0",
       "versions": [
         {
-          "version": "1.2.0",
+          "version": "1.2.4",
           "date": "2026-12-22",
-          "publishedAt": "2026-12-22T13:32:33Z",
-          "buildVersion": "12222100",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-          "size": 7135513,
+          "publishedAt": "2026-12-22T17:32:00Z",
+          "buildVersion": "12230121",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
           "minOSVersion": "26.0",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required."
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures."
         }
       ],
       "releaseChannels": [
@@ -434,14 +434,14 @@
           "track": "stable",
           "releases": [
             {
-              "version": "1.2.0",
+              "version": "1.2.4",
               "date": "2026-12-22",
-              "publishedAt": "2026-12-22T13:32:33Z",
-              "buildVersion": "12222100",
-              "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-              "size": 7135513,
+              "publishedAt": "2026-12-22T17:32:00Z",
+              "buildVersion": "12230121",
+              "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+              "size": 7142403,
               "minOSVersion": "26.0",
-              "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required."
+              "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures."
             }
           ]
         }
@@ -607,22 +607,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.7",
+      "version": "2.7.1",
       "versionDate": "2026-12-22",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-      "size": 8624989,
+      "versionDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "size": 8638961,
       "minOSVersion": "26.0",
       "versions": [
         {
-          "version": "2.7",
+          "version": "2.7.1",
           "date": "2026-12-22",
-          "publishedAt": "2026-12-22T03:37:58Z",
+          "publishedAt": "2026-12-22T15:27:07Z",
           "buildVersion": "1",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-          "size": 8624989,
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961,
           "minOSVersion": "26.0",
-          "localizedDescription": ""
+          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1"
         }
       ],
       "releaseChannels": [
@@ -630,14 +630,14 @@
           "track": "stable",
           "releases": [
             {
-              "version": "2.7",
+              "version": "2.7.1",
               "date": "2026-12-22",
-              "publishedAt": "2026-12-22T03:37:58Z",
+              "publishedAt": "2026-12-22T15:27:07Z",
               "buildVersion": "1",
-              "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-              "size": 8624989,
+              "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+              "size": 8638961,
               "minOSVersion": "26.0",
-              "localizedDescription": ""
+              "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1"
             }
           ]
         }
