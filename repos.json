@@ -97,5 +97,13 @@
     "description": "iOS 虚拟定位工具（bundled 版，内置 MFi 身份）：通过 iAP2 协议向本机下发定位，单点定位、路径模拟、手绘路径、GPX 导入、路网规划与系统定位生效检查，无需电脑或蓝牙配对。需要 iOS 16.0 及以上；安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/D1ngtalk/iap2loc",
     "iconURL": "https://cdn.jsdelivr.net/gh/D1ngtalk/iap2loc@main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     "asset_include": "ios-bundled.ipa"
+  },
+  {
+    "repo": "34306/FilzaJailed27",
+    "name": "FilzaJailed27",
+    "subtitle": "Filza 沙盒逃逸 · 支持 iOS 27",
+    "description": "Filza 5.0.1 注入沙盒逃逸 tweak 的文件管理器，免越狱浏览系统文件。支持 iOS 17.0–26.0.1 与 iOS 27.0–27.2.1（iPhone 11 至 Duo，含 MTE 机型；iOS 27 走 Terminus ANE 内核读写，升级 27.3 后失效）。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/34306/FilzaJailed27",
+    "iconURL": "https://cdn.jsdelivr.net/gh/Yakult00/ios-source@main/icons/FilzaJailed27.png",
+    "version_from_tag": true
   }
 ]
