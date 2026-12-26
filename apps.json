@@ -399,55 +399,6 @@
       ]
     },
     {
-      "name": "FilzaJailed27",
-      "bundleIdentifier": "com.34306.filza5",
-      "developerName": "34306",
-      "subtitle": "Filza 沙盒逃逸 · 支持 iOS 27",
-      "localizedDescription": "Filza 5.0.1 注入沙盒逃逸 tweak 的文件管理器，免越狱浏览系统文件。支持 iOS 17.0–26.0.1 与 iOS 27.0–27.2.1（iPhone 11 至 Duo，含 MTE 机型；iOS 27 走 Terminus ANE 内核读写，升级 27.3 后失效）。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/34306/FilzaJailed27",
-      "iconURL": "https://cdn.jsdelivr.net/gh/Yakult00/ios-source@main/icons/FilzaJailed27.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0",
-      "versionDate": "2026-12-26",
-      "versionDescription": "initial support iOS 27.0-27.2.1",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
-      "size": 21231598,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2026-12-26",
-          "publishedAt": "2026-12-26T05:33:31Z",
-          "buildVersion": "3.0",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
-          "size": 21231598,
-          "minOSVersion": "15.0",
-          "localizedDescription": "initial support iOS 27.0-27.2.1"
-        }
-      ],
-      "releaseChannels": [
-        {
-          "track": "stable",
-          "releases": [
-            {
-              "version": "3.0",
-              "date": "2026-12-26",
-              "publishedAt": "2026-12-26T05:33:31Z",
-              "buildVersion": "3.0",
-              "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
-              "size": 21231598,
-              "minOSVersion": "15.0",
-              "localizedDescription": "initial support iOS 27.0-27.2.1"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
