@@ -105,5 +105,13 @@
     "description": "无越狱的 iOS 容器管理工具：应用数据、补丁、任意文件替换与一键恢复、清理、壁纸与拨号主题。支持 iOS 27.0–27.2（另含 17/18、26 与 27.3 部分版本）；签名时须保留 App Group 权限，安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/QuinnTangO/3106",
     "iconURL": "https://cdn.jsdelivr.net/gh/QuinnTangO/3106@3106/ThreeOneOSSix/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
     "asset_include": "unsigned.ipa"
+  },
+  {
+    "repo": "Ping-2o/lara-f2",
+    "name": "lara-f2",
+    "subtitle": "ANE 内核读写美化工具箱",
+    "description": "基于 ANE F2 plane-ID 内核读写的免越狱自定义工具箱，支持 iOS 27.0–27.2.1（27.3+ 不支持）：SpringBoard 自定义、Liquid Glass、密码键盘主题、字体与卡面覆盖、MobileGestalt 编辑、文件管理、App 解密、OTA 与屏幕时间等。数据型内核读写、无持久化，重启后需重新运行。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/Ping-2o/lara-f2",
+    "iconURL": "https://cdn.jsdelivr.net/gh/Ping-2o/lara-f2@main/lara.png",
+    "asset_include": "lara-f2.ipa"
   }
 ]
