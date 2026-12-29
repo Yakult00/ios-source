@@ -595,6 +595,55 @@
       ]
     },
     {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "subtitle": "ANE 内核读写美化工具箱",
+      "localizedDescription": "基于 ANE F2 plane-ID 内核读写的免越狱自定义工具箱，支持 iOS 27.0–27.2.1（27.3+ 不支持）：SpringBoard 自定义、Liquid Glass、密码键盘主题、字体与卡面覆盖、MobileGestalt 编辑、文件管理、App 解密、OTA 与屏幕时间等。数据型内核读写、无持久化，重启后需重新运行。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/Ping-2o/lara-f2",
+      "iconURL": "https://cdn.jsdelivr.net/gh/Ping-2o/lara-f2@main/lara.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.3",
+      "versionDate": "2026-12-28",
+      "versionDescription": "# v2.0.3-terminus — hybrid smart port (audit 190)\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## What changed\r\n\r\n### 39-bit classic path restored (lara main v1.1.3 proven primitive)\r\n- Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\r\n  clone transport (`f2leak_tpl*.hwx`, `leak23*.hwx`, `terminus_backend.*`).\r\n- Clone architecture is profile-driven (`clone_architecture` preferred, subtype\r\n  fallback); direct remains preferred when available.\r\n- Terminus runtime is reserved for 42-bit/MTE and explicit\r\n  `-terminusdirect` / `-terminusbulk` on 39-bit.\r\n\r\n### 42-bit/MTE path — Cyanide-terminus beta-4 policy + selected beta-5 fixes\r\n- Default is ANE-direct with a persistent acknowledged bulk session kept open\r\n  for the session (no close-after-init). Socket carrier is opt-in\r\n  (`-terminussocket`) only, and `socket_compatible=false` is accepted.\r\n- Kept safe beta-5 fixes: 42-bit MTE tag preservation, H18 freeze-pointer MTE\r\n  repair, S9 carrier proof, live RemoteCall layout resolver, XNU\r\n  exception-handler teardown / machine-flag restore.\r\n- Audit 190 P0/P1: aperture `0xfffffd...` accepted only on 42-bit while the\r\n  39-bit band is rejected on 42-bit; bulk `restorePending` state retains the\r\n  context until both caches verify restored; bounded cleanup ordering restores\r\n  socket queue/close before ANE drain; template catalog hash cached;\r\n  `-terminusdirect`/`-terminusbulk` wired; no-readback/blocked exact writes\r\n  (`kwrite64_exact_noreadback`/`kwrite64_exact_blocked`,\r\n  `tr_write64_exact_noreadback`/`tr_write64_exact_blocked`) wired into\r\n  RemoteCall TRO/mutex/guard/AST handoffs; exact-write scratch deferred on\r\n  socket paths; MTE selftest read-only safe mode; dead legacy Duo overlay\r\n  files (`terminus_remote_call.*`, `terminus_worker_io.*`, `terminus_stub.h`)\r\n  removed.\r\n- `laramgr.swift`: foreground resume always routed off-main via\r\n  `resumeAfterBackground()`/`cleanupQueue`; background suspend restores t",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+      "size": 15665715,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-28",
+          "publishedAt": "2026-12-28T20:04:25Z",
+          "buildVersion": "51",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+          "size": 15665715,
+          "minOSVersion": "16.0",
+          "localizedDescription": "# v2.0.3-terminus — hybrid smart port (audit 190)\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## What changed\r\n\r\n### 39-bit classic path restored (lara main v1.1.3 proven primitive)\r\n- Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\r\n  clone transport (`f2leak_tpl*.hwx`, `leak23*.hwx`, `terminus_backend.*`).\r\n- Clone architecture is profile-driven (`clone_architecture` preferred, subtype\r\n  fallback); direct remains preferred when available.\r\n- Terminus runtime is reserved for 42-bit/MTE and explicit\r\n  `-terminusdirect` / `-terminusbulk` on 39-bit.\r\n\r\n### 42-bit/MTE path — Cyanide-terminus beta-4 policy + selected beta-5 fixes\r\n- Default is ANE-direct with a persistent acknowledged bulk session kept open\r\n  for the session (no close-after-init). Socket carrier is opt-in\r\n  (`-terminussocket`) only, and `socket_compatible=false` is accepted.\r\n- Kept safe beta-5 fixes: 42-bit MTE tag preservation, H18 freeze-pointer MTE\r\n  repair, S9 carrier proof, live RemoteCall layout resolver, XNU\r\n  exception-handler teardown / machine-flag restore.\r\n- Audit 190 P0/P1: aperture `0xfffffd...` accepted only on 42-bit while the\r\n  39-bit band is rejected on 42-bit; bulk `restorePending` state retains the\r\n  context until both caches verify restored; bounded cleanup ordering restores\r\n  socket queue/close before ANE drain; template catalog hash cached;\r\n  `-terminusdirect`/`-terminusbulk` wired; no-readback/blocked exact writes\r\n  (`kwrite64_exact_noreadback`/`kwrite64_exact_blocked`,\r\n  `tr_write64_exact_noreadback`/`tr_write64_exact_blocked`) wired into\r\n  RemoteCall TRO/mutex/guard/AST handoffs; exact-write scratch deferred on\r\n  socket paths; MTE selftest read-only safe mode; dead legacy Duo overlay\r\n  files (`terminus_remote_call.*`, `terminus_worker_io.*`, `terminus_stub.h`)\r\n  removed.\r\n- `laramgr.swift`: foreground resume always routed off-main via\r\n  `resumeAfterBackground()`/`cleanupQueue`; background suspend restores t"
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "2.0.3",
+              "date": "2026-12-28",
+              "publishedAt": "2026-12-28T20:04:25Z",
+              "buildVersion": "51",
+              "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+              "size": 15665715,
+              "minOSVersion": "16.0",
+              "localizedDescription": "# v2.0.3-terminus — hybrid smart port (audit 190)\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## What changed\r\n\r\n### 39-bit classic path restored (lara main v1.1.3 proven primitive)\r\n- Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\r\n  clone transport (`f2leak_tpl*.hwx`, `leak23*.hwx`, `terminus_backend.*`).\r\n- Clone architecture is profile-driven (`clone_architecture` preferred, subtype\r\n  fallback); direct remains preferred when available.\r\n- Terminus runtime is reserved for 42-bit/MTE and explicit\r\n  `-terminusdirect` / `-terminusbulk` on 39-bit.\r\n\r\n### 42-bit/MTE path — Cyanide-terminus beta-4 policy + selected beta-5 fixes\r\n- Default is ANE-direct with a persistent acknowledged bulk session kept open\r\n  for the session (no close-after-init). Socket carrier is opt-in\r\n  (`-terminussocket`) only, and `socket_compatible=false` is accepted.\r\n- Kept safe beta-5 fixes: 42-bit MTE tag preservation, H18 freeze-pointer MTE\r\n  repair, S9 carrier proof, live RemoteCall layout resolver, XNU\r\n  exception-handler teardown / machine-flag restore.\r\n- Audit 190 P0/P1: aperture `0xfffffd...` accepted only on 42-bit while the\r\n  39-bit band is rejected on 42-bit; bulk `restorePending` state retains the\r\n  context until both caches verify restored; bounded cleanup ordering restores\r\n  socket queue/close before ANE drain; template catalog hash cached;\r\n  `-terminusdirect`/`-terminusbulk` wired; no-readback/blocked exact writes\r\n  (`kwrite64_exact_noreadback`/`kwrite64_exact_blocked`,\r\n  `tr_write64_exact_noreadback`/`tr_write64_exact_blocked`) wired into\r\n  RemoteCall TRO/mutex/guard/AST handoffs; exact-write scratch deferred on\r\n  socket paths; MTE selftest read-only safe mode; dead legacy Duo overlay\r\n  files (`terminus_remote_call.*`, `terminus_worker_io.*`, `terminus_stub.h`)\r\n  removed.\r\n- `laramgr.swift`: foreground resume always routed off-main via\r\n  `resumeAfterBackground()`/`cleanupQueue`; background suspend restores t"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Locus",
       "bundleIdentifier": "com.chrismack.locus",
       "developerName": "ChrisMack32",
