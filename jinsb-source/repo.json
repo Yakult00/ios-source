@@ -1,0 +1,18 @@
+{
+ "name": "YangJiiii",
+ "description": "Tweaks cho jinsb.",
+ "icon": "icon.png",
+ "packages": [
+  {
+   "id": "com.yangjiii.island",
+   "name": "Notisland",
+   "version": "1.0",
+   "author": "YangJiiii",
+   "description": "Notifications in the Dynamic Island, drawn with the island's own elements: the picture on the left, the name on the right, and the title and message when it opens large. Tap to open the notification.",
+   "section": "System",
+   "file": "packages/com.yangjiii.island-1.0.json",
+   "sha256": "73dd97b0125d63c11ca6b82195f0b6dd1fe410151ef3269c1a11629459662620",
+   "icon": "icons/com.yangjiii.island.png"
+  }
+ ]
+}
