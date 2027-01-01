@@ -595,6 +595,55 @@
       ]
     },
     {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "SpringBoard 与 App 注入插件工具箱",
+      "localizedDescription": "免越狱注入工具：向 SpringBoard 和 App 注入插件，支持 iOS 27.0–27.2.1。内置网速状态栏、时钟下日期、MilkyWay 悬浮窗、Atria 主屏布局、Cylinder 翻页特效、剪贴板历史、图标主题、字体与键盘样式等，另可给 Facebook/YouTube/X/TikTok 注入去广告插件。注意：不能在 LiveContainer 里用（会被转成 arm64），必须直接签名安装到桌面，签名工具须保留 arm64e；插件不持久，注销/重启后需重新注入。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/34306/jinsb",
+      "iconURL": "https://cdn.jsdelivr.net/gh/34306/jinsb@main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.4.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+      "size": 3972490,
+      "minOSVersion": "26.5",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2027-01-01",
+          "publishedAt": "2027-01-01T05:08:17Z",
+          "buildVersion": "1",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490,
+          "minOSVersion": "26.5",
+          "localizedDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool."
+        }
+      ],
+      "releaseChannels": [
+        {
+          "track": "stable",
+          "releases": [
+            {
+              "version": "2.4.0",
+              "date": "2027-01-01",
+              "publishedAt": "2027-01-01T05:08:17Z",
+              "buildVersion": "1",
+              "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+              "size": 3972490,
+              "minOSVersion": "26.5",
+              "localizedDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "lara-f2",
       "bundleIdentifier": "com.roooot.lara",
       "developerName": "Ping-2o",
