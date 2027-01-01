@@ -113,5 +113,13 @@
     "description": "基于 ANE F2 plane-ID 内核读写的免越狱自定义工具箱，支持 iOS 27.0–27.2.1（27.3+ 不支持）：SpringBoard 自定义、Liquid Glass、密码键盘主题、字体与卡面覆盖、MobileGestalt 编辑、文件管理、App 解密、OTA 与屏幕时间等。数据型内核读写、无持久化，重启后需重新运行。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：AGPL-3.0 · 项目主页：https://github.com/Ping-2o/lara-f2",
     "iconURL": "https://cdn.jsdelivr.net/gh/Ping-2o/lara-f2@main/lara.png",
     "asset_include": "lara-f2.ipa"
+  },
+  {
+    "repo": "34306/jinsb",
+    "name": "jinsb",
+    "subtitle": "SpringBoard 与 App 注入插件工具箱",
+    "description": "免越狱注入工具：向 SpringBoard 和 App 注入插件，支持 iOS 27.0–27.2.1。内置网速状态栏、时钟下日期、MilkyWay 悬浮窗、Atria 主屏布局、Cylinder 翻页特效、剪贴板历史、图标主题、字体与键盘样式等，另可给 Facebook/YouTube/X/TikTok 注入去广告插件。注意：不能在 LiveContainer 里用（会被转成 arm64），必须直接签名安装到桌面，签名工具须保留 arm64e；插件不持久，注销/重启后需重新注入。安装包未签名，请用自己的工具签名后安装。\n\n开源协议：GPL-3.0 · 项目主页：https://github.com/34306/jinsb",
+    "iconURL": "https://cdn.jsdelivr.net/gh/34306/jinsb@main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "asset_include": "jinsb.ipa"
   }
 ]
